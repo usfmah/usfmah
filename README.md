@@ -2,7 +2,7 @@
 
 *Somewhere between a TCP socket and a production database.*
 
-I write backend software, occasionally descend a layer, and usually come back with more questions.
+I write software wherever the problem takes me. Usually, that's the backend.
 
 ---
 
