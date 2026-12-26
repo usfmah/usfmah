@@ -45,4 +45,4 @@ The abstraction is nice. I'd still like to know what's underneath it.
 
 ### elsewhere on the internet
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-30363d?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-mahmoud-169312222/) [![Twitter](https://img.shields.io/badge/Twitter-30363d?style=flat-square&logo=x&logoColor=white)](https://x.com/Ussefmahh) [![YouTube](https://img.shields.io/badge/YouTube-30363d?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@soofa32)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-30363d?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-mahmoud-169312222/) [![Twitter](https://img.shields.io/badge/Twitter-30363d?style=flat-square&logo=x&logoColor=white)](https://x.com/Ussefmahh) [![Gmail](https://img.shields.io/badge/Gmail-30363d?style=flat-square&logo=gmail&logoColor=white)](mailto:yusufmahmoud.dev@gmail.com) [![YouTube](https://img.shields.io/badge/YouTube-30363d?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@soofa32)
