@@ -11,9 +11,9 @@ I write backend software, occasionally descend a layer, and usually come back wi
 | project | what I worked on |
 | :--- | :--- |
 | [pgagroal](https://github.com/pgagroal/pgagroal/pulls?q=is%3Apr+author%3Ausfmah) | Address-filtering bugs in C: bounds checks, integer parsing, and IPv6 network matching. Small symbols, large consequences. |
-| [cisys](https://github.com/mnemosyne-systems/cisys/pulls?q=is%3Apr+author%3Ausfmah) | Project membership, authorization boundaries, and [database constraints and indexing](https://github.com/mnemosyne-systems/cisys/pull/98). |
-| [pgexporter](https://github.com/pgexporter/pgexporter/pulls?q=is%3Apr+author%3Ausfmah) | Retiring PostgreSQL 13 support and [preserving file permissions](https://github.com/pgexporter/pgexporter/pull/653). |
-| [OneBusAway](https://github.com/OneBusAway/vehicle-positions/pulls?q=is%3Apr+author%3Ausfmah) | Contributions to vehicle-positions, including rider token identifiers, logout handling, and [a small admin UI fix](https://github.com/OneBusAway/vehicle-positions/pull/1239). |
+| [cisys](https://github.com/mnemosyne-systems/cisys/pulls?q=is%3Apr+author%3Ausfmah) | Project membership, authorization boundaries, and database constraints and indexing. |
+| [pgexporter](https://github.com/pgexporter/pgexporter/pulls?q=is%3Apr+author%3Ausfmah) | Retiring PostgreSQL 13 support and preserving file permissions. |
+| [OneBusAway](https://github.com/OneBusAway/vehicle-positions/pulls?q=is%3Apr+author%3Ausfmah) | Contributions to vehicle-positions, including rider token identifiers, logout handling, and a small admin UI fix. |
 
 ### assorted machinery
 
